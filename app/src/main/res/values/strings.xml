@@ -1,0 +1,29 @@
+<resources>
+
+    <string name="app_name">CaféTone</string>
+
+    <string name="dashboard_title">AUDIO MASTER</string>
+
+    <string name="label_virtualizer">Soundstage</string>
+
+    <string name="label_reverb">Ambience</string>
+
+    <string name="status_inactive">Engine Standby</string>
+
+    <string name="status_active">Processing Signal</string>
+
+    <string name="session_id_fmt">Session ID: %d</string>
+
+    <string name="power_on">ON</string>
+
+    <string name="power_off">OFF</string>
+
+    <string name="notif_channel">CaféTone Engine</string>
+
+    <string name="notif_desc">Audio processing service is active</string>
+
+    <string name="perm_rationale">CaféTone requires audio permissions to intercept signals from music apps.</string>
+
+</resources>
+
+

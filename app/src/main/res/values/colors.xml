@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Sony Premium Audio Palette -->
+
+    <color name="onyx_black">#050505</color>
+
+    <color name="deep_charcoal">#121212</color>
+
+    <color name="surface_grey">#1E1E1E</color>
+
+    <color name="metallic_gold">#D4AF37</color>
+
+    <color name="metallic_gold_dim">#80D4AF37</color>
+
+    <color name="copper_accent">#B87333</color>
+
+    <color name="text_primary">#E0E0E0</color>
+
+    <color name="text_secondary">#808080</color>
+
+    <color name="signal_active">#00E676</color>
+
+</resources>
+
+
